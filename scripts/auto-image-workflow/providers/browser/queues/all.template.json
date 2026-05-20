@@ -1,0 +1,19 @@
+[
+  {
+    "id": "sample_single_item_cutout",
+    "prompt": "请直接生成图片。只生成一个独立游戏物品/单体资产，主体单独居中且边缘完整；不要多个物品、道具套装、组合展示、物品堆叠、拼贴图、多个主体变体或多格排版；物品过多会互相融合，导致生图、抠图和组件提取失败；不要文字、不要标签、不要水印、不要敏感词或违规内容。",
+    "styleHints": [
+      "项目既有美术风格",
+      "清晰单主体"
+    ],
+    "sizeRequirement": "输出保持单主体构图，留出后续裁切空间，不要生成素材集合。",
+    "backgroundHints": [
+      "solid color background"
+    ],
+    "cutoutPolicy": "solid_background_high_contrast",
+    "outputWidth": 1024,
+    "outputHeight": 1024,
+    "subjectWidthRatio": 0.78,
+    "subjectHeightRatio": 0.78
+  }
+]
